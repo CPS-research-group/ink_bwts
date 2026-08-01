@@ -1,0 +1,7 @@
+=== RGL Full-Training Summary ===
+Source directory : /home/subratpp/nesy_ink/outputs/full_training/point_maze/hard_maze/RGL
+Metric file      : simulation_time.txt
+Simulations used : 5
+Average time (s) : 6022.96
+Std. error (s)  : 2063.39
+===============================

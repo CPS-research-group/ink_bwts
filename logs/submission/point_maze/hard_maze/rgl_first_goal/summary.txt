@@ -1,0 +1,9 @@
+=== RGL First-Goal Summary ===
+Source directory : /home/subratpp/nesy_ink/outputs/till_first_goal/point_maze/hard_maze/RGL
+Metric file      : first_goal.txt
+Simulations used : 50
+Average steps    : 17456.02
+Std. error       : 5584.82
+Average run time : 1017.70
+Std. error (time): 362.51
+===============================

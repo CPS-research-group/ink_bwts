@@ -1,0 +1,13 @@
+Simulation 0: D* avg steps = 99.00 (time 0.02s), BWTS avg steps = 140.00 (time 81.59s)
+Simulation 1: D* avg steps = 115.00 (time 0.02s), BWTS avg steps = 187.00 (time 110.01s)
+Simulation 2: D* avg steps = 56.00 (time 0.01s), BWTS avg steps = 48.00 (time 42.57s)
+Simulation 3: D* avg steps = 42.00 (time 0.01s), BWTS avg steps = 24.00 (time 10.99s)
+Simulation 4: D* avg steps = 45.00 (time 0.01s), BWTS avg steps = 141.00 (time 8.91s)
+Simulation 5: D* avg steps = 31.00 (time 0.01s), BWTS avg steps = 141.00 (time 52.54s)
+Simulation 6: D* avg steps = 58.00 (time 0.01s), BWTS avg steps = 63.00 (time 33.72s)
+Simulation 7: D* avg steps = 206.00 (time 0.04s), BWTS avg steps = 169.00 (time 551.02s)
+Simulation 8: D* avg steps = 177.00 (time 0.03s), BWTS avg steps = 112.00 (time 40.95s)
+Simulation 9: D* avg steps = 98.00 (time 0.02s), BWTS avg steps = 118.00 (time 22.89s)
+====
+DSTAR overall avg steps = 92.70, std. error = 18.77; avg time = 0.02s, std. error = 0.00s
+BWTS overall avg steps = 114.30, std. error = 16.85; avg time = 95.52s, std. error = 51.56s

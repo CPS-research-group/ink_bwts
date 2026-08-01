@@ -1,0 +1,9 @@
+Simulation 0: RGL avg steps = 36.60 (time 0.55s), D* avg steps = 58.00 (time 0.02s), BWTS avg steps = 61.70 (time 12.89s)
+Simulation 1: RGL avg steps = 40.80 (time 0.24s), D* avg steps = 65.30 (time 0.02s), BWTS avg steps = 63.60 (time 7.22s)
+Simulation 2: RGL avg steps = 46.50 (time 0.26s), D* avg steps = 99.80 (time 0.03s), BWTS avg steps = 102.00 (time 22.97s)
+Simulation 3: RGL avg steps = 33.70 (time 0.37s), D* avg steps = 61.90 (time 0.02s), BWTS avg steps = 83.70 (time 16.91s)
+Simulation 4: RGL avg steps = 42.80 (time 0.28s), D* avg steps = 39.50 (time 0.01s), BWTS avg steps = 45.70 (time 5.70s)
+====
+RGL overall avg steps = 40.08, std. error = 2.97; avg time = 0.34s, std. error = 0.02s
+DSTAR overall avg steps = 64.90, std. error = 9.17; avg time = 0.02s, std. error = 0.00s
+BWTS overall avg steps = 71.34, std. error = 10.15; avg time = 13.14s, std. error = 2.78s

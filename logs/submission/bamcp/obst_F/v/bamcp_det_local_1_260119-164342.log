@@ -1,0 +1,472 @@
+[LOG] writing all prints & errors to: logs/submission/bamcp/obst_F/v/bamcp_det_local_1_260119-164342.log
+Grid Axis: vertical, ITER: 1000, c_puct: 5.0, need_obstacle: False, bin_range: 2.0, num_seeds: 5, seed: 10
+Samopler Method: det_local, Prob Type: 1, LR: 0.96, MAX_STEPS: 200
+====================Log Message=====================
+bamcp_planner local_det with 
+==================================================== 
+
+Generated 80 configurations | with obstacles 80
+[[0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0]]
+Total Probability: 1.0000000000000004
+Number of actions: 8
+===================== 
+
+D* Planner on all valid hypothesis grids (with obstacles)
+D* Planning Time over 80 grids: 0.03 seconds
+D* Average (Uniform) Cost: 23.89777054234136
+Cost List: [(500, 14.727922061357859), (501, 12.727922061357859), (502, 15.727922061357859), (503, 17.72792206135786), (504, 19.72792206135786), (505, 21.72792206135786), (506, 23.72792206135786), (507, 25.72792206135786), (508, 27.72792206135786), (509, 29.72792206135786), (510, 41.041630560342604), (511, 14.727922061357859), (512, 12.727922061357859), (513, 15.727922061357859), (514, 17.72792206135786), (515, 19.72792206135786), (516, 21.72792206135786), (517, 23.72792206135786), (518, 25.72792206135786), (519, 27.72792206135786), (520, 41.04163056034261), (521, 37.62741699796952), (522, 14.727922061357859), (523, 12.727922061357859), (524, 15.727922061357859), (525, 17.72792206135786), (526, 19.72792206135786), (527, 21.72792206135786), (528, 23.72792206135786), (529, 25.72792206135786), (530, 41.04163056034261), (531, 37.62741699796952), (532, 34.21320343559643), (533, 14.727922061357859), (534, 12.727922061357859), (535, 15.727922061357859), (536, 17.72792206135786), (537, 19.72792206135786), (538, 21.72792206135786), (539, 23.72792206135786), (540, 41.04163056034261), (541, 37.62741699796952), (542, 34.21320343559643), (543, 30.798989873223338), (544, 14.727922061357859), (545, 12.727922061357859), (546, 15.727922061357859), (547, 17.72792206135786), (548, 19.72792206135786), (549, 21.72792206135786), (550, 41.04163056034262), (551, 37.627416997969526), (552, 34.21320343559643), (553, 30.798989873223338), (554, 27.384776310850242), (555, 14.727922061357859), (556, 12.727922061357859), (557, 15.727922061357859), (558, 17.72792206135786), (559, 19.72792206135786), (560, 41.04163056034262), (561, 37.627416997969526), (562, 34.213203435596434), (563, 30.798989873223338), (564, 27.384776310850242), (565, 23.970562748477146), (566, 14.727922061357859), (567, 12.727922061357859), (568, 15.727922061357859), (569, 17.72792206135786), (570, 41.041630560342625), (571, 37.62741699796953), (572, 34.213203435596434), (573, 30.798989873223338), (574, 27.384776310850242), (575, 23.970562748477146), (576, 20.55634918610405), (577, 14.727922061357859), (578, 12.727922061357859), (579, 15.727922061357859)]
+---------------------- 
+
+=====================> Weighted Average
+D* Average (Weighted) Cost: 23.19066376115479
+===================== 
+
+Optimal (if env is known) Average Cost: 14.485281374238573
+--------------------- 
+
+Optimal (if env is known) Average (Weighted) Cost: 14.48528137423857
+===================== 
+
+obstacle grid:
+ [[0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0]
+ [0 0 0 0 0 0 0 0 0 0]]
+-------MCTS Planner
+----- Seed 1/5 -----
+Grid Index: 500, Probability: 0.0200 | Cost: 28.90
+Grid Index: 501, Probability: 0.0200 | Cost: 21.90
+Grid Index: 502, Probability: 0.0200 | Cost: 21.07
+Grid Index: 503, Probability: 0.0200 | Cost: 20.90
+Grid Index: 504, Probability: 0.0200 | Cost: 19.49
+Grid Index: 505, Probability: 0.0200 | Cost: 21.49
+Grid Index: 506, Probability: 0.0200 | Cost: 23.31
+Grid Index: 507, Probability: 0.0200 | Cost: 28.49
+Grid Index: 508, Probability: 0.0200 | Cost: 28.07
+Grid Index: 509, Probability: 0.0200 | Cost: 30.66
+Grid Index: 510, Probability: 0.0200 | Cost: 202.49
+Grid Index: 511, Probability: 0.0200 | Cost: 21.07
+Grid Index: 512, Probability: 0.0200 | Cost: 22.24
+Grid Index: 513, Probability: 0.0200 | Cost: 22.24
+Grid Index: 514, Probability: 0.0200 | Cost: 22.07
+Grid Index: 515, Probability: 0.0200 | Cost: 27.07
+Grid Index: 516, Probability: 0.0200 | Cost: 30.07
+Grid Index: 517, Probability: 0.0200 | Cost: 17.07
+Grid Index: 518, Probability: 0.0200 | Cost: 23.66
+Grid Index: 519, Probability: 0.0200 | Cost: 35.90
+Grid Index: 520, Probability: 0.0150 | Cost: 138.97
+Grid Index: 521, Probability: 0.0150 | Cost: 23.49
+Grid Index: 522, Probability: 0.0150 | Cost: 22.07
+Grid Index: 523, Probability: 0.0150 | Cost: 35.31
+Grid Index: 524, Probability: 0.0150 | Cost: 29.90
+Grid Index: 525, Probability: 0.0150 | Cost: 28.49
+Grid Index: 526, Probability: 0.0150 | Cost: 20.24
+Grid Index: 527, Probability: 0.0150 | Cost: 40.49
+Grid Index: 528, Probability: 0.0150 | Cost: 30.83
+Grid Index: 529, Probability: 0.0150 | Cost: 23.00
+Grid Index: 530, Probability: 0.0150 | Cost: 204.14
+Grid Index: 531, Probability: 0.0150 | Cost: 19.49
+Grid Index: 532, Probability: 0.0150 | Cost: 204.14
+Grid Index: 533, Probability: 0.0150 | Cost: 28.07
+Grid Index: 534, Probability: 0.0150 | Cost: 179.56
+Grid Index: 535, Probability: 0.0150 | Cost: 33.90
+Grid Index: 536, Probability: 0.0150 | Cost: 17.83
+Grid Index: 537, Probability: 0.0150 | Cost: 22.49
+Grid Index: 538, Probability: 0.0150 | Cost: 24.66
+Grid Index: 539, Probability: 0.0150 | Cost: 33.31
+Grid Index: 540, Probability: 0.0100 | Cost: 204.56
+Grid Index: 541, Probability: 0.0100 | Cost: 32.90
+Grid Index: 542, Probability: 0.0100 | Cost: 67.28
+Grid Index: 543, Probability: 0.0100 | Cost: 69.80
+Grid Index: 544, Probability: 0.0100 | Cost: 54.73
+Grid Index: 545, Probability: 0.0100 | Cost: 29.24
+Grid Index: 546, Probability: 0.0100 | Cost: 26.07
+Grid Index: 547, Probability: 0.0100 | Cost: 33.24
+Grid Index: 548, Probability: 0.0100 | Cost: 23.24
+Grid Index: 549, Probability: 0.0100 | Cost: 30.83
+Grid Index: 550, Probability: 0.0100 | Cost: 205.63
+Grid Index: 551, Probability: 0.0100 | Cost: 72.28
+Grid Index: 552, Probability: 0.0100 | Cost: 75.63
+Grid Index: 553, Probability: 0.0100 | Cost: 76.38
+Grid Index: 554, Probability: 0.0100 | Cost: 25.90
+Grid Index: 555, Probability: 0.0100 | Cost: 29.07
+Grid Index: 556, Probability: 0.0100 | Cost: 61.38
+Grid Index: 557, Probability: 0.0100 | Cost: 24.66
+Grid Index: 558, Probability: 0.0100 | Cost: 58.49
+Grid Index: 559, Probability: 0.0100 | Cost: 24.24
+Grid Index: 560, Probability: 0.0050 | Cost: 203.31
+Grid Index: 561, Probability: 0.0050 | Cost: 83.94
+Grid Index: 562, Probability: 0.0050 | Cost: 66.46
+Grid Index: 563, Probability: 0.0050 | Cost: 66.87
+Grid Index: 564, Probability: 0.0050 | Cost: 54.63
+Grid Index: 565, Probability: 0.0050 | Cost: 36.49
+Grid Index: 566, Probability: 0.0050 | Cost: 50.31
+Grid Index: 567, Probability: 0.0050 | Cost: 32.90
+Grid Index: 568, Probability: 0.0050 | Cost: 19.07
+Grid Index: 569, Probability: 0.0050 | Cost: 51.07
+Grid Index: 570, Probability: 0.0050 | Cost: 207.46
+Grid Index: 571, Probability: 0.0050 | Cost: 80.36
+Grid Index: 572, Probability: 0.0050 | Cost: 78.70
+Grid Index: 573, Probability: 0.0050 | Cost: 204.97
+Grid Index: 574, Probability: 0.0050 | Cost: 42.80
+Grid Index: 575, Probability: 0.0050 | Cost: 59.97
+Grid Index: 576, Probability: 0.0050 | Cost: 21.07
+Grid Index: 577, Probability: 0.0050 | Cost: 42.97
+Grid Index: 578, Probability: 0.0050 | Cost: 22.07
+Grid Index: 579, Probability: 0.0050 | Cost: 35.90
+BAMPC Planning Time: 4400.22 seconds
+BAMCP: Average Cost: 56.44 | Weighted Average Cost: 50.33
+----- Seed 2/5 -----
+Grid Index: 500, Probability: 0.0200 | Cost: 19.31
+Grid Index: 501, Probability: 0.0200 | Cost: 22.07
+Grid Index: 502, Probability: 0.0200 | Cost: 23.73
+Grid Index: 503, Probability: 0.0200 | Cost: 22.14
+Grid Index: 504, Probability: 0.0200 | Cost: 20.49
+Grid Index: 505, Probability: 0.0200 | Cost: 20.49
+Grid Index: 506, Probability: 0.0200 | Cost: 20.90
+Grid Index: 507, Probability: 0.0200 | Cost: 24.49
+Grid Index: 508, Probability: 0.0200 | Cost: 23.49
+Grid Index: 509, Probability: 0.0200 | Cost: 36.24
+Grid Index: 510, Probability: 0.0200 | Cost: 23.66
+Grid Index: 511, Probability: 0.0200 | Cost: 26.07
+Grid Index: 512, Probability: 0.0200 | Cost: 20.90
+Grid Index: 513, Probability: 0.0200 | Cost: 28.31
+Grid Index: 514, Probability: 0.0200 | Cost: 37.31
+Grid Index: 515, Probability: 0.0200 | Cost: 31.31
+Grid Index: 516, Probability: 0.0200 | Cost: 24.90
+Grid Index: 517, Probability: 0.0200 | Cost: 22.07
+Grid Index: 518, Probability: 0.0200 | Cost: 29.49
+Grid Index: 519, Probability: 0.0200 | Cost: 36.73
+Grid Index: 520, Probability: 0.0150 | Cost: 166.80
+Grid Index: 521, Probability: 0.0150 | Cost: 75.21
+Grid Index: 522, Probability: 0.0150 | Cost: 21.24
+Grid Index: 523, Probability: 0.0150 | Cost: 19.49
+Grid Index: 524, Probability: 0.0150 | Cost: 33.07
+Grid Index: 525, Probability: 0.0150 | Cost: 16.24
+Grid Index: 526, Probability: 0.0150 | Cost: 45.31
+Grid Index: 527, Probability: 0.0150 | Cost: 35.49
+Grid Index: 528, Probability: 0.0150 | Cost: 39.07
+Grid Index: 529, Probability: 0.0150 | Cost: 27.66
+Grid Index: 530, Probability: 0.0150 | Cost: 204.56
+Grid Index: 531, Probability: 0.0150 | Cost: 104.28
+Grid Index: 532, Probability: 0.0150 | Cost: 26.07
+Grid Index: 533, Probability: 0.0150 | Cost: 66.31
+Grid Index: 534, Probability: 0.0150 | Cost: 56.80
+Grid Index: 535, Probability: 0.0150 | Cost: 17.49
+Grid Index: 536, Probability: 0.0150 | Cost: 27.90
+Grid Index: 537, Probability: 0.0150 | Cost: 42.49
+Grid Index: 538, Probability: 0.0150 | Cost: 24.49
+Grid Index: 539, Probability: 0.0150 | Cost: 24.83
+Grid Index: 540, Probability: 0.0100 | Cost: 204.97
+Grid Index: 541, Probability: 0.0100 | Cost: 24.07
+Grid Index: 542, Probability: 0.0100 | Cost: 38.49
+Grid Index: 543, Probability: 0.0100 | Cost: 22.83
+Grid Index: 544, Probability: 0.0100 | Cost: 25.49
+Grid Index: 545, Probability: 0.0100 | Cost: 53.56
+Grid Index: 546, Probability: 0.0100 | Cost: 21.49
+Grid Index: 547, Probability: 0.0100 | Cost: 29.07
+Grid Index: 548, Probability: 0.0100 | Cost: 31.31
+Grid Index: 549, Probability: 0.0100 | Cost: 28.83
+Grid Index: 550, Probability: 0.0100 | Cost: 205.38
+Grid Index: 551, Probability: 0.0100 | Cost: 82.28
+Grid Index: 552, Probability: 0.0100 | Cost: 26.07
+Grid Index: 553, Probability: 0.0100 | Cost: 56.63
+Grid Index: 554, Probability: 0.0100 | Cost: 69.21
+Grid Index: 555, Probability: 0.0100 | Cost: 45.80
+Grid Index: 556, Probability: 0.0100 | Cost: 34.73
+Grid Index: 557, Probability: 0.0100 | Cost: 60.49
+Grid Index: 558, Probability: 0.0100 | Cost: 31.31
+Grid Index: 559, Probability: 0.0100 | Cost: 31.41
+Grid Index: 560, Probability: 0.0050 | Cost: 207.87
+Grid Index: 561, Probability: 0.0050 | Cost: 206.21
+Grid Index: 562, Probability: 0.0050 | Cost: 66.87
+Grid Index: 563, Probability: 0.0050 | Cost: 204.97
+Grid Index: 564, Probability: 0.0050 | Cost: 49.56
+Grid Index: 565, Probability: 0.0050 | Cost: 52.38
+Grid Index: 566, Probability: 0.0050 | Cost: 20.66
+Grid Index: 567, Probability: 0.0050 | Cost: 22.31
+Grid Index: 568, Probability: 0.0050 | Cost: 26.66
+Grid Index: 569, Probability: 0.0050 | Cost: 137.90
+Grid Index: 570, Probability: 0.0050 | Cost: 207.04
+Grid Index: 571, Probability: 0.0050 | Cost: 205.80
+Grid Index: 572, Probability: 0.0050 | Cost: 206.21
+Grid Index: 573, Probability: 0.0050 | Cost: 25.07
+Grid Index: 574, Probability: 0.0050 | Cost: 206.21
+Grid Index: 575, Probability: 0.0050 | Cost: 53.80
+Grid Index: 576, Probability: 0.0050 | Cost: 58.56
+Grid Index: 577, Probability: 0.0050 | Cost: 32.07
+Grid Index: 578, Probability: 0.0050 | Cost: 21.07
+Grid Index: 579, Probability: 0.0050 | Cost: 41.90
+BAMPC Planning Time: 4643.21 seconds
+BAMCP: Average Cost: 59.57 | Weighted Average Cost: 47.90
+----- Seed 3/5 -----
+Grid Index: 500, Probability: 0.0200 | Cost: 20.49
+Grid Index: 501, Probability: 0.0200 | Cost: 18.49
+Grid Index: 502, Probability: 0.0200 | Cost: 18.49
+Grid Index: 503, Probability: 0.0200 | Cost: 18.73
+Grid Index: 504, Probability: 0.0200 | Cost: 23.31
+Grid Index: 505, Probability: 0.0200 | Cost: 24.90
+Grid Index: 506, Probability: 0.0200 | Cost: 20.90
+Grid Index: 507, Probability: 0.0200 | Cost: 20.24
+Grid Index: 508, Probability: 0.0200 | Cost: 25.49
+Grid Index: 509, Probability: 0.0200 | Cost: 30.31
+Grid Index: 510, Probability: 0.0200 | Cost: 20.24
+Grid Index: 511, Probability: 0.0200 | Cost: 28.49
+Grid Index: 512, Probability: 0.0200 | Cost: 22.31
+Grid Index: 513, Probability: 0.0200 | Cost: 18.90
+Grid Index: 514, Probability: 0.0200 | Cost: 24.49
+Grid Index: 515, Probability: 0.0200 | Cost: 19.24
+Grid Index: 516, Probability: 0.0200 | Cost: 37.14
+Grid Index: 517, Probability: 0.0200 | Cost: 22.49
+Grid Index: 518, Probability: 0.0200 | Cost: 38.31
+Grid Index: 519, Probability: 0.0200 | Cost: 32.07
+Grid Index: 520, Probability: 0.0150 | Cost: 203.31
+Grid Index: 521, Probability: 0.0150 | Cost: 25.73
+Grid Index: 522, Probability: 0.0150 | Cost: 19.49
+Grid Index: 523, Probability: 0.0150 | Cost: 50.14
+Grid Index: 524, Probability: 0.0150 | Cost: 202.49
+Grid Index: 525, Probability: 0.0150 | Cost: 23.66
+Grid Index: 526, Probability: 0.0150 | Cost: 20.07
+Grid Index: 527, Probability: 0.0150 | Cost: 24.83
+Grid Index: 528, Probability: 0.0150 | Cost: 39.07
+Grid Index: 529, Probability: 0.0150 | Cost: 28.24
+Grid Index: 530, Probability: 0.0150 | Cost: 205.38
+Grid Index: 531, Probability: 0.0150 | Cost: 25.49
+Grid Index: 532, Probability: 0.0150 | Cost: 87.04
+Grid Index: 533, Probability: 0.0150 | Cost: 203.73
+Grid Index: 534, Probability: 0.0150 | Cost: 44.80
+Grid Index: 535, Probability: 0.0150 | Cost: 43.56
+Grid Index: 536, Probability: 0.0150 | Cost: 57.31
+Grid Index: 537, Probability: 0.0150 | Cost: 30.49
+Grid Index: 538, Probability: 0.0150 | Cost: 32.90
+Grid Index: 539, Probability: 0.0150 | Cost: 42.49
+Grid Index: 540, Probability: 0.0100 | Cost: 205.38
+Grid Index: 541, Probability: 0.0100 | Cost: 168.53
+Grid Index: 542, Probability: 0.0100 | Cost: 73.63
+Grid Index: 543, Probability: 0.0100 | Cost: 94.80
+Grid Index: 544, Probability: 0.0100 | Cost: 43.38
+Grid Index: 545, Probability: 0.0100 | Cost: 21.73
+Grid Index: 546, Probability: 0.0100 | Cost: 48.07
+Grid Index: 547, Probability: 0.0100 | Cost: 21.07
+Grid Index: 548, Probability: 0.0100 | Cost: 35.90
+Grid Index: 549, Probability: 0.0100 | Cost: 41.49
+Grid Index: 550, Probability: 0.0100 | Cost: 206.21
+Grid Index: 551, Probability: 0.0100 | Cost: 68.21
+Grid Index: 552, Probability: 0.0100 | Cost: 205.80
+Grid Index: 553, Probability: 0.0100 | Cost: 30.66
+Grid Index: 554, Probability: 0.0100 | Cost: 47.80
+Grid Index: 555, Probability: 0.0100 | Cost: 25.49
+Grid Index: 556, Probability: 0.0100 | Cost: 34.73
+Grid Index: 557, Probability: 0.0100 | Cost: 20.49
+Grid Index: 558, Probability: 0.0100 | Cost: 25.07
+Grid Index: 559, Probability: 0.0100 | Cost: 28.90
+Grid Index: 560, Probability: 0.0050 | Cost: 206.21
+Grid Index: 561, Probability: 0.0050 | Cost: 204.97
+Grid Index: 562, Probability: 0.0050 | Cost: 205.38
+Grid Index: 563, Probability: 0.0050 | Cost: 61.63
+Grid Index: 564, Probability: 0.0050 | Cost: 46.97
+Grid Index: 565, Probability: 0.0050 | Cost: 25.07
+Grid Index: 566, Probability: 0.0050 | Cost: 24.49
+Grid Index: 567, Probability: 0.0050 | Cost: 28.90
+Grid Index: 568, Probability: 0.0050 | Cost: 36.07
+Grid Index: 569, Probability: 0.0050 | Cost: 28.73
+Grid Index: 570, Probability: 0.0050 | Cost: 205.38
+Grid Index: 571, Probability: 0.0050 | Cost: 204.56
+Grid Index: 572, Probability: 0.0050 | Cost: 206.63
+Grid Index: 573, Probability: 0.0050 | Cost: 61.21
+Grid Index: 574, Probability: 0.0050 | Cost: 42.73
+Grid Index: 575, Probability: 0.0050 | Cost: 45.73
+Grid Index: 576, Probability: 0.0050 | Cost: 36.31
+Grid Index: 577, Probability: 0.0050 | Cost: 34.49
+Grid Index: 578, Probability: 0.0050 | Cost: 16.24
+Grid Index: 579, Probability: 0.0050 | Cost: 23.49
+BAMPC Planning Time: 5022.04 seconds
+BAMCP: Average Cost: 63.60 | Weighted Average Cost: 54.05
+----- Seed 4/5 -----
+Grid Index: 500, Probability: 0.0200 | Cost: 18.49
+Grid Index: 501, Probability: 0.0200 | Cost: 19.07
+Grid Index: 502, Probability: 0.0200 | Cost: 21.49
+Grid Index: 503, Probability: 0.0200 | Cost: 27.73
+Grid Index: 504, Probability: 0.0200 | Cost: 25.66
+Grid Index: 505, Probability: 0.0200 | Cost: 21.90
+Grid Index: 506, Probability: 0.0200 | Cost: 20.49
+Grid Index: 507, Probability: 0.0200 | Cost: 21.90
+Grid Index: 508, Probability: 0.0200 | Cost: 28.31
+Grid Index: 509, Probability: 0.0200 | Cost: 32.49
+Grid Index: 510, Probability: 0.0200 | Cost: 16.83
+Grid Index: 511, Probability: 0.0200 | Cost: 26.24
+Grid Index: 512, Probability: 0.0200 | Cost: 24.90
+Grid Index: 513, Probability: 0.0200 | Cost: 34.90
+Grid Index: 514, Probability: 0.0200 | Cost: 20.49
+Grid Index: 515, Probability: 0.0200 | Cost: 31.97
+Grid Index: 516, Probability: 0.0200 | Cost: 24.66
+Grid Index: 517, Probability: 0.0200 | Cost: 28.49
+Grid Index: 518, Probability: 0.0200 | Cost: 32.66
+Grid Index: 519, Probability: 0.0200 | Cost: 31.07
+Grid Index: 520, Probability: 0.0150 | Cost: 204.97
+Grid Index: 521, Probability: 0.0150 | Cost: 35.49
+Grid Index: 522, Probability: 0.0150 | Cost: 20.07
+Grid Index: 523, Probability: 0.0150 | Cost: 17.49
+Grid Index: 524, Probability: 0.0150 | Cost: 19.49
+Grid Index: 525, Probability: 0.0150 | Cost: 37.14
+Grid Index: 526, Probability: 0.0150 | Cost: 49.56
+Grid Index: 527, Probability: 0.0150 | Cost: 21.66
+Grid Index: 528, Probability: 0.0150 | Cost: 26.07
+Grid Index: 529, Probability: 0.0150 | Cost: 26.73
+Grid Index: 530, Probability: 0.0150 | Cost: 206.63
+Grid Index: 531, Probability: 0.0150 | Cost: 38.90
+Grid Index: 532, Probability: 0.0150 | Cost: 81.46
+Grid Index: 533, Probability: 0.0150 | Cost: 29.49
+Grid Index: 534, Probability: 0.0150 | Cost: 25.49
+Grid Index: 535, Probability: 0.0150 | Cost: 55.14
+Grid Index: 536, Probability: 0.0150 | Cost: 61.49
+Grid Index: 537, Probability: 0.0150 | Cost: 28.73
+Grid Index: 538, Probability: 0.0150 | Cost: 36.90
+Grid Index: 539, Probability: 0.0150 | Cost: 38.66
+Grid Index: 540, Probability: 0.0100 | Cost: 205.80
+Grid Index: 541, Probability: 0.0100 | Cost: 203.31
+Grid Index: 542, Probability: 0.0100 | Cost: 69.63
+Grid Index: 543, Probability: 0.0100 | Cost: 79.63
+Grid Index: 544, Probability: 0.0100 | Cost: 100.56
+Grid Index: 545, Probability: 0.0100 | Cost: 42.73
+Grid Index: 546, Probability: 0.0100 | Cost: 24.90
+Grid Index: 547, Probability: 0.0100 | Cost: 22.49
+Grid Index: 548, Probability: 0.0100 | Cost: 41.90
+Grid Index: 549, Probability: 0.0100 | Cost: 23.49
+Grid Index: 550, Probability: 0.0100 | Cost: 206.21
+Grid Index: 551, Probability: 0.0100 | Cost: 204.14
+Grid Index: 552, Probability: 0.0100 | Cost: 30.49
+Grid Index: 553, Probability: 0.0100 | Cost: 79.80
+Grid Index: 554, Probability: 0.0100 | Cost: 54.38
+Grid Index: 555, Probability: 0.0100 | Cost: 38.73
+Grid Index: 556, Probability: 0.0100 | Cost: 39.31
+Grid Index: 557, Probability: 0.0100 | Cost: 71.07
+Grid Index: 558, Probability: 0.0100 | Cost: 35.90
+Grid Index: 559, Probability: 0.0100 | Cost: 30.66
+Grid Index: 560, Probability: 0.0050 | Cost: 204.97
+Grid Index: 561, Probability: 0.0050 | Cost: 206.21
+Grid Index: 562, Probability: 0.0050 | Cost: 66.04
+Grid Index: 563, Probability: 0.0050 | Cost: 73.63
+Grid Index: 564, Probability: 0.0050 | Cost: 19.90
+Grid Index: 565, Probability: 0.0050 | Cost: 43.56
+Grid Index: 566, Probability: 0.0050 | Cost: 38.31
+Grid Index: 567, Probability: 0.0050 | Cost: 19.07
+Grid Index: 568, Probability: 0.0050 | Cost: 37.66
+Grid Index: 569, Probability: 0.0050 | Cost: 28.31
+Grid Index: 570, Probability: 0.0050 | Cost: 206.21
+Grid Index: 571, Probability: 0.0050 | Cost: 144.46
+Grid Index: 572, Probability: 0.0050 | Cost: 68.46
+Grid Index: 573, Probability: 0.0050 | Cost: 24.07
+Grid Index: 574, Probability: 0.0050 | Cost: 64.46
+Grid Index: 575, Probability: 0.0050 | Cost: 49.80
+Grid Index: 576, Probability: 0.0050 | Cost: 22.90
+Grid Index: 577, Probability: 0.0050 | Cost: 24.31
+Grid Index: 578, Probability: 0.0050 | Cost: 20.49
+Grid Index: 579, Probability: 0.0050 | Cost: 23.07
+BAMPC Planning Time: 4470.66 seconds
+BAMCP: Average Cost: 57.03 | Weighted Average Cost: 49.10
+----- Seed 5/5 -----
+Grid Index: 500, Probability: 0.0200 | Cost: 28.24
+Grid Index: 501, Probability: 0.0200 | Cost: 22.31
+Grid Index: 502, Probability: 0.0200 | Cost: 22.73
+Grid Index: 503, Probability: 0.0200 | Cost: 17.07
+Grid Index: 504, Probability: 0.0200 | Cost: 24.90
+Grid Index: 505, Probability: 0.0200 | Cost: 28.49
+Grid Index: 506, Probability: 0.0200 | Cost: 25.90
+Grid Index: 507, Probability: 0.0200 | Cost: 28.90
+Grid Index: 508, Probability: 0.0200 | Cost: 24.66
+Grid Index: 509, Probability: 0.0200 | Cost: 33.49
+Grid Index: 510, Probability: 0.0200 | Cost: 18.31
+Grid Index: 511, Probability: 0.0200 | Cost: 24.07
+Grid Index: 512, Probability: 0.0200 | Cost: 22.73
+Grid Index: 513, Probability: 0.0200 | Cost: 20.49
+Grid Index: 514, Probability: 0.0200 | Cost: 29.14
+Grid Index: 515, Probability: 0.0200 | Cost: 21.31
+Grid Index: 516, Probability: 0.0200 | Cost: 22.49
+Grid Index: 517, Probability: 0.0200 | Cost: 26.07
+Grid Index: 518, Probability: 0.0200 | Cost: 30.31
+Grid Index: 519, Probability: 0.0200 | Cost: 49.14
+Grid Index: 520, Probability: 0.0150 | Cost: 203.73
+Grid Index: 521, Probability: 0.0150 | Cost: 20.90
+Grid Index: 522, Probability: 0.0150 | Cost: 21.90
+Grid Index: 523, Probability: 0.0150 | Cost: 41.66
+Grid Index: 524, Probability: 0.0150 | Cost: 20.49
+Grid Index: 525, Probability: 0.0150 | Cost: 53.31
+Grid Index: 526, Probability: 0.0150 | Cost: 17.66
+Grid Index: 527, Probability: 0.0150 | Cost: 31.66
+Grid Index: 528, Probability: 0.0150 | Cost: 57.07
+Grid Index: 529, Probability: 0.0150 | Cost: 32.07
+Grid Index: 530, Probability: 0.0150 | Cost: 205.80
+Grid Index: 531, Probability: 0.0150 | Cost: 174.70
+Grid Index: 532, Probability: 0.0150 | Cost: 110.04
+Grid Index: 533, Probability: 0.0150 | Cost: 21.49
+Grid Index: 534, Probability: 0.0150 | Cost: 29.66
+Grid Index: 535, Probability: 0.0150 | Cost: 19.66
+Grid Index: 536, Probability: 0.0150 | Cost: 42.49
+Grid Index: 537, Probability: 0.0150 | Cost: 30.07
+Grid Index: 538, Probability: 0.0150 | Cost: 36.56
+Grid Index: 539, Probability: 0.0150 | Cost: 27.66
+Grid Index: 540, Probability: 0.0100 | Cost: 202.90
+Grid Index: 541, Probability: 0.0100 | Cost: 204.56
+Grid Index: 542, Probability: 0.0100 | Cost: 101.38
+Grid Index: 543, Probability: 0.0100 | Cost: 90.63
+Grid Index: 544, Probability: 0.0100 | Cost: 63.80
+Grid Index: 545, Probability: 0.0100 | Cost: 29.90
+Grid Index: 546, Probability: 0.0100 | Cost: 42.73
+Grid Index: 547, Probability: 0.0100 | Cost: 35.07
+Grid Index: 548, Probability: 0.0100 | Cost: 20.24
+Grid Index: 549, Probability: 0.0100 | Cost: 30.66
+Grid Index: 550, Probability: 0.0100 | Cost: 206.21
+Grid Index: 551, Probability: 0.0100 | Cost: 97.11
+Grid Index: 552, Probability: 0.0100 | Cost: 80.80
+Grid Index: 553, Probability: 0.0100 | Cost: 29.66
+Grid Index: 554, Probability: 0.0100 | Cost: 65.38
+Grid Index: 555, Probability: 0.0100 | Cost: 27.24
+Grid Index: 556, Probability: 0.0100 | Cost: 18.24
+Grid Index: 557, Probability: 0.0100 | Cost: 23.07
+Grid Index: 558, Probability: 0.0100 | Cost: 20.66
+Grid Index: 559, Probability: 0.0100 | Cost: 47.49
+Grid Index: 560, Probability: 0.0050 | Cost: 205.38
+Grid Index: 561, Probability: 0.0050 | Cost: 205.38
+Grid Index: 562, Probability: 0.0050 | Cost: 100.46
+Grid Index: 563, Probability: 0.0050 | Cost: 54.63
+Grid Index: 564, Probability: 0.0050 | Cost: 46.38
+Grid Index: 565, Probability: 0.0050 | Cost: 70.38
+Grid Index: 566, Probability: 0.0050 | Cost: 18.07
+Grid Index: 567, Probability: 0.0050 | Cost: 24.49
+Grid Index: 568, Probability: 0.0050 | Cost: 26.66
+Grid Index: 569, Probability: 0.0050 | Cost: 30.66
+Grid Index: 570, Probability: 0.0050 | Cost: 206.63
+Grid Index: 571, Probability: 0.0050 | Cost: 205.80
+Grid Index: 572, Probability: 0.0050 | Cost: 206.21
+Grid Index: 573, Probability: 0.0050 | Cost: 73.46
+Grid Index: 574, Probability: 0.0050 | Cost: 82.63
+Grid Index: 575, Probability: 0.0050 | Cost: 47.97
+Grid Index: 576, Probability: 0.0050 | Cost: 49.97
+Grid Index: 577, Probability: 0.0050 | Cost: 33.90
+Grid Index: 578, Probability: 0.0050 | Cost: 17.07
+Grid Index: 579, Probability: 0.0050 | Cost: 16.49
+BAMPC Planning Time: 4801.63 seconds
+BAMCP: Average Cost: 61.00 | Weighted Average Cost: 51.38
+Average BAMCP Planning Time over 5 runs: 4667.55 seconds +- 225.59
+---Done----
+Average (uniform) Strategy Cost: 59.53 ± 2.63
+Average (uniform) Strategy [56.44, 59.57, 63.6, 57.03, 61.0]
+---
+Average (weighted) Strategy Cost: 50.55 ± 2.10
+Average (weighted) Strategy [50.33, 47.9, 54.05, 49.1, 51.38]
