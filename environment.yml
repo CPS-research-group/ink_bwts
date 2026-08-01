@@ -1,4 +1,4 @@
-name: nesy_ink
+name: ink_bwts
 channels:
   - conda-forge
   - defaults

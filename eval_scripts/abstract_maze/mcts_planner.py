@@ -6,6 +6,7 @@ import pandas as pd
 import numpy as np
 from phrl.generator.ugrid_gen import grid_config_vary_wall_hole_dist, scalar_distance_to_prob, normalize_probs_grids
 from phrl.planner.mcts import MCTSPlanner, weighted_avg, uniform_avg, planner
+from configs.config import PROJECT_PATH
 
 # fix seed for reproducibility
 seed = 999
@@ -48,7 +49,7 @@ elif grid_axis == "horizontal":
 else:
     ga = "v"
 
-log_dir = f"logs/submission/obst_{'T' if need_obstacle else 'F'}/{ga}/{ITER//1000}K/"
+log_dir = PROJECT_PATH + f"/logs/submission/obst_{'T' if need_obstacle else 'F'}/{ga}/{ITER//1000}K/"
 os.makedirs(log_dir, exist_ok=True)
 
 # build a descriptive filename; customize fields as you like

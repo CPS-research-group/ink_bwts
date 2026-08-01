@@ -4,11 +4,15 @@
 ## Installation
 ```bash
 conda env create -f environment.yml
-conda activate nesy_ink
+conda activate ink_bwts
 ```
 Ensure current pwd is added to PYTHONPATH:
 ```bash
 conda env config vars set PYTHONPATH="$PWD:$PYTHONPATH"
+```
+Set `PROJECT_PATH` in [`configs/config.py`](configs/config.py) to the absolute path of this repo on your machine. Imports and file paths (logs, outputs, saved models) throughout `phrl`, `train_scripts`, and `eval_scripts` are resolved from this single constant, so it's the only place you need to update if the repo is moved or cloned elsewhere:
+```python
+PROJECT_PATH = "/absolute/path/to/ink_bwts"
 ```
 Install mujoco. Ensure .mujoco installation added to LD_LIBRARY_PATH
 ```bash
@@ -23,7 +27,6 @@ Ensure:
 - mujoco_py is importing (check mujoco installation and path, this may raise error and require some apt-get installation depending upon your system)
 
 ## Overview
-Change project path in `configs/config'
 
 ## Pre-Training
 To pretrain NNs in clean maze for use in high level planning.
