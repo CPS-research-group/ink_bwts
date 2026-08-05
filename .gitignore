@@ -4,19 +4,18 @@
 
 # Ignore Python cache directories recursively
 **/__pycache__/
+/pybamcp/__pycache__/**
 
 # Ignore trained models directory
-/trained_models/
 /outputs/
-/logs/submission/**/*.pdf
+/logs/**/*.pdf
 
-/test_notebooks/**
-/pybamcp/bamcp_runs/**
-/pybamcp/__pycache__/**
+
+
+
+
 
 # Ignore Jupyter logs
 jupyter.log
 *.ipynb_checkpoints
 *.ipynb~
-
-/out/**
