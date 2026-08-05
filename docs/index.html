@@ -1,0 +1,105 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN">
+<html>
+
+<style type="text/css">
+  body {
+    font-family: "Titillium Web","HelveticaNeue-Light", "Helvetica Neue Light", "Helvetica Neue", Helvetica, Arial, "Lucida Grande", sans-serif;
+    font-weight:300;
+    font-size:18px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 1100px;
+  }
+
+  h1 {
+    font-weight:300;
+  }
+
+  a:link,a:visited
+  {
+    color: #1367a7;
+    text-decoration: none;
+  }
+  a:hover {
+    color: #208799;
+  }
+
+  hr
+  {
+    border: 0;
+    height: 1px;
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0));
+  }
+</style>
+<link href='https://fonts.googleapis.com/css?family=Titillium+Web:400,600,400italic,600italic,300,300italic' rel='stylesheet' type='text/css'>
+  <head>
+    <link rel="icon" type="image/png" href="resources/ntu_logo.png">
+    <title>InK</title>
+    <meta property='og:title' content='InK: Neurosymbolic HRL with Incremental Knowledge' />
+    <meta property="og:description" content="Panda, Genest, Easwaran. Neurosymbolic Reasoning with Incremental Knowledge for Sample Efficient Hierarchical Reinforcement Learning. In ECML-PKDD, 2026." />
+    <meta property='og:url' content='https://cps-research-group.github.io/ink_bwts/' />
+  </head>
+  <body>
+        <br>
+        <center><span style="font-size:36px;font-weight:bold;color:#182B49">Neurosymbolic Reasoning with Incremental Knowledge for Sample Efficient Hierarchical Reinforcement Learning</span></center>
+
+        <table align=center width=900px>
+          <tr>
+            <td align=center width=250px>
+            <center><span style="font-size:20px"><a href="https://subratpp.github.io/" target="_blank">Subrat Prasad Panda</a><sup>1</sup></span></center></td>
+            <td align=center width=250px>
+              <center><span style="font-size:20px"><a href="https://perso.crans.org/genest/" target="_blank">Blaise Genest</a><sup>2</sup></span></center></td>
+            <td align=center width=250px>
+                <center><span style="font-size:20px"><a href="https://personal.ntu.edu.sg/arvinde/" target="_blank">Arvind Easwaran</a><sup>1</sup></span></center></td>
+          <tr/>
+         </table>
+
+        <table align=center width=700px>
+          <tr>
+            <td align=center width=350px><center><sup>1 </sup><span style="font-size:18px">NTU, Singapore</span></center></td>
+            <td align=center width=350px><center><sup>2 </sup><span style="font-size:18px">CNRS, IPAL, France and CNRS@CREATE, Singapore</span></center></td>
+          <tr/>
+        </table>
+        <table align=center width=400px>
+          <tr>
+            <td align=center width=150px>
+            <center><span style="font-size:24px">ECML-PKDD 2026</span></center></td>
+          <tr/>
+        </table>
+        <br>
+        <center>
+          <img src="resources/ntu_logo.png" height="70px" style="margin-right:40px">
+          <img src="resources/descartes_logo.jpg" height="70px">
+        </center>
+        <br>
+        <hr>
+
+        <center id="abstract"><h1>Abstract</h1></center>
+        (Flat) Reinforcement Learning (RL) agents face significant challenges in environments with sparse rewards that require long-horizon reasoning. A compelling approach to improve sample efficiency is to incorporate knowledge into learning and decision-making. In standard Hierarchical RL (HRL), knowledge is encoded in a fixed, non-updatable form, such as architectural choices, and remains unchanged throughout learning. With fixed HRL, reasoning with incremental knowledge learned during exploration is impractical before sufficient environmental knowledge is acquired, leading to poor sample efficiency. In this work, we propose neurosymbolic HRL with Incremental Knowledge (InK): symbolic high-level components perform symbolic planning (e.g. using D*) on an updatable representation of current InK, while low-level goal-conditioned neural modules learn motion primitives through experience using reward shaping. Experiments on navigation tasks demonstrate that incorporating InK substantially improves sample efficiency. Additionally, to perform optimal symbolic planning given prior knowledge about the world, we develop Belief World Tree Search.
+        <br>
+        <hr>
+
+        <center id="sourceCode"><h1>Paper, code and citation</h1></center>
+
+        <table align=center width=900px>
+          <tr>
+          <td width=900px style="text-align:center"> <span style="font-size:20px">
+            Subrat Prasad Panda, Blaise Genest and Arvind Easwaran<br/>
+            <a href="https://arxiv.org/abs/2608.02993" target="_blank">Neurosymbolic Reasoning with Incremental Knowledge for Sample Efficient Hierarchical Reinforcement Learning</a> <br/>
+            <i>European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases (ECML-PKDD)</i>, 2026 <br/>
+            [<a href="https://arxiv.org/pdf/2608.02993" target="_blank">PDF</a>]
+            [<a href="https://arxiv.org/abs/2608.02993" target="_blank">arXiv</a>]
+            [<a href="https://github.com/CPS-research-group/ink_bwts" target="_blank">Code</a>]
+            [<a href="resources/bib.txt">Bibtex</a>]
+            [<a href="resources/poster.pdf">Poster</a>]
+</span>
+        </td>
+        </tr>
+      </table>
+
+      <br>
+      <hr>
+
+    <br><br>
+</body>
+</html>
