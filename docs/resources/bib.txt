@@ -1,0 +1,8 @@
+@inproceedings{panda2026neurosymbolic,
+  title={Neurosymbolic Reasoning with Incremental Knowledge for Sample Efficient Hierarchical Reinforcement Learning},
+  author={Panda, Subrat Prasad and Genest, Blaise and Easwaran, Arvind},
+  booktitle={Joint European Conference on Machine Learning and Knowledge Discovery in Databases},
+  pages={558--576},
+  year={2026},
+  organization={Springer}
+}
